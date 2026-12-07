@@ -301,29 +301,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EC3DLUFD6TC020215</id>
-    <link>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-gray-2026/</link>
-    <brand>Jetour</brand>
-    <model>Dashing, I</model>
-    <year>2026</year>
-    <title>Jetour Dashing, I Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC020215/0/full.webp?v=37a457c46298</image_link>
-    <price>2949900 RUB</price>
-    <sale_price>2399900 RUB</sale_price>
-    <min_price>2399900 RUB</min_price>
-    <max_price>2949900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC3DLUFD6TC020215</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EC3DLUFD7TC016917</id>
     <link>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-white-2026/</link>
     <brand>Jetour</brand>
@@ -439,6 +416,98 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>EFEDB21B1T4000896</id>
+    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</link>
+    <brand>Votour</brand>
+    <model>V5</model>
+    <year>2026</year>
+    <title>Votour V5 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/0/full.webp?v=2bcd431dfbcf</image_link>
+    <price>2649900 RUB</price>
+    <sale_price>2209900 RUB</sale_price>
+    <min_price>2209900 RUB</min_price>
+    <max_price>2649900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EFEDB21B1T4000896</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EFEDB21B3T4000902</id>
+    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</link>
+    <brand>Votour</brand>
+    <model>V5</model>
+    <year>2026</year>
+    <title>Votour V5 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/0/full.webp?v=34226e684890</image_link>
+    <price>2649900 RUB</price>
+    <sale_price>2209900 RUB</sale_price>
+    <min_price>2209900 RUB</min_price>
+    <max_price>2649900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EFEDB21B3T4000902</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EFEDB21B6T4000893</id>
+    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</link>
+    <brand>Votour</brand>
+    <model>V5</model>
+    <year>2026</year>
+    <title>Votour V5 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/0/full.webp?v=7e4dfe3a77c3</image_link>
+    <price>2649900 RUB</price>
+    <sale_price>2209900 RUB</sale_price>
+    <min_price>2209900 RUB</min_price>
+    <max_price>2649900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EFEDB21B6T4000893</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EFEDB21B8T4101594</id>
+    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-grey-2026/</link>
+    <brand>Votour</brand>
+    <model>V5</model>
+    <year>2026</year>
+    <title>Votour V5 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/0/full.webp?v=acf10e7db2a3</image_link>
+    <price>2649900 RUB</price>
+    <sale_price>2209900 RUB</sale_price>
+    <min_price>2209900 RUB</min_price>
+    <max_price>2649900 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EFEDB21B8T4101594</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LNNBBDEE2TDC75115</id>
     <link>https://jetour-alpha.ru/cars/jetour-t1-15hyb-at-347-hp-premium-silver-2026/</link>
     <brand>Jetour</brand>
@@ -537,7 +606,7 @@
     <model>T1</model>
     <year>2026</year>
     <title>Jetour T1 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/0/full.webp?v=71550439d9d6</image_link>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/0/full.webp?v=be83abcba217</image_link>
     <price>4249900 RUB</price>
     <sale_price>3699900 RUB</sale_price>
     <min_price>3699900 RUB</min_price>
@@ -560,7 +629,7 @@
     <model>T1</model>
     <year>2026</year>
     <title>Jetour T1 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/0/full.webp?v=1a4219070bc1</image_link>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/0/full.webp?v=bfbb6f40e17d</image_link>
     <price>4249900 RUB</price>
     <sale_price>3699900 RUB</sale_price>
     <min_price>3699900 RUB</min_price>

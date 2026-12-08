@@ -29,6 +29,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/9/full.webp?v=5748c1859f17</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/10/full.webp?v=887987316044</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/11/full.webp?v=03ece875b7fa</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/12/full.webp?v=3f6f4c8d0437</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/13/full.webp?v=3d616a97337b</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37CUSM8TC007453/15/full.webp?v=1e252bdda23a</image>
       </images>
     </car>
@@ -61,6 +63,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/10/full.webp?v=9c3823bc63d8</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/11/full.webp?v=5657af987883</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/12/full.webp?v=0ae723f4f0c9</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/13/full.webp?v=d9b0a7d4ac7b</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/14/full.webp?v=739d3a1946c9</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/17/full.webp?v=a3c7ad487243</image>
       </images>
     </car>
@@ -92,6 +96,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM5TC008057/9/full.webp?v=31bbe65e4a26</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM5TC008057/10/full.webp?v=545d291bc560</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM5TC008057/11/full.webp?v=1f20c6c9248e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM5TC008057/12/full.webp?v=5c111e507ece</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM5TC008057/13/full.webp?v=46d54768cd59</image>
       </images>
     </car>
     <car>
@@ -122,6 +128,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC007922/9/full.webp?v=44b1579ae031</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC007922/10/full.webp?v=9421096960f3</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC007922/11/full.webp?v=e163f412b639</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC007922/12/full.webp?v=468947aa7160</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC007922/13/full.webp?v=1fe3e53fee0e</image>
       </images>
     </car>
     <car>
@@ -152,6 +160,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC008052/9/full.webp?v=9ce818b7936b</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC008052/10/full.webp?v=84988453e6b5</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC008052/11/full.webp?v=b4ff1fd13d35</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC008052/12/full.webp?v=5f12db9f3252</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM6TC008052/13/full.webp?v=10abf8ec95ab</image>
       </images>
     </car>
     <car>
@@ -182,6 +192,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/9/full.webp?v=7532ac744287</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/10/full.webp?v=042570bd8c79</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/11/full.webp?v=f678ec389944</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/12/full.webp?v=4b0053087b00</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/13/full.webp?v=e15e89c0555e</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD0TC018914/14/full.webp?v=6601063403ee</image>
       </images>
     </car>
@@ -214,6 +226,7 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD1TC021420/10/full.webp?v=283d825d8c78</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD1TC021420/11/full.webp?v=44a291def130</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD1TC021420/12/full.webp?v=d38f6e20e421</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD1TC021420/13/full.webp?v=150417e088a9</image>
       </images>
     </car>
     <car>
@@ -224,10 +237,10 @@
       <year>2026</year>
       <vin>EC3DLUFD3TC016638</vin>
       <price>2949900</price>
-      <sale_price>2399900</sale_price>
+      <sale_price>2349900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
+      <max_benefit>600000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
@@ -245,6 +258,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016638/10/full.webp?v=d2f49a0b070f</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016638/11/full.webp?v=396e5509884e</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016638/12/full.webp?v=2e19a9e6c118</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016638/13/full.webp?v=b040001b91e7</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016638/14/full.webp?v=329a0635b4fa</image>
       </images>
     </car>
     <car>
@@ -275,6 +290,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/9/full.webp?v=5f58e371c565</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/10/full.webp?v=8db0f15f2618</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/11/full.webp?v=67f921c8b001</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/12/full.webp?v=930b99f393c1</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/13/full.webp?v=d1c9096d5f24</image>
       </images>
     </car>
     <car>
@@ -306,6 +323,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/10/full.webp?v=77ecd6079ba6</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/11/full.webp?v=a7b0c8882bad</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/12/full.webp?v=7f240087884e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/13/full.webp?v=9748bf9b3de0</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/14/full.webp?v=887b9db0090e</image>
       </images>
     </car>
     <car>
@@ -336,6 +355,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/9/full.webp?v=66140a5074d0</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/10/full.webp?v=b149964b166f</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/11/full.webp?v=6b73e47fb8e0</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/12/full.webp?v=34119942d4b4</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/13/full.webp?v=75996662e100</image>
       </images>
     </car>
     <car>
@@ -366,6 +387,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC016861/9/full.webp?v=24fddde3eee2</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC016861/10/full.webp?v=1d051334fef1</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC016861/11/full.webp?v=b4ee4f77d9f5</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC016861/12/full.webp?v=d042b41a625f</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC016861/13/full.webp?v=60a55e33a1cf</image>
       </images>
     </car>
     <car>
@@ -397,6 +420,7 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC017203/10/full.webp?v=97357552fdaa</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC017203/11/full.webp?v=bc66c1b0ef32</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC017203/12/full.webp?v=306826c0ecd3</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD6TC017203/13/full.webp?v=2c573705dd67</image>
       </images>
     </car>
     <car>
@@ -429,6 +453,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD7TC016917/11/full.webp?v=7fea7f04c162</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD7TC016917/12/full.webp?v=5e2fd3b5989b</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD7TC016917/13/full.webp?v=db123a56d23c</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD7TC016917/14/full.webp?v=34134e74d62e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD7TC016917/15/full.webp?v=9bee6fc5f885</image>
       </images>
     </car>
     <car>
@@ -461,6 +487,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A2S0000079/11/full.webp?v=899223197a0d</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A2S0000079/12/full.webp?v=d722ecdfaf2c</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A2S0000079/13/full.webp?v=6355a141039a</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A2S0000079/14/full.webp?v=5a591116e75f</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A2S0000079/15/full.webp?v=9dabdc49c052</image>
       </images>
     </car>
     <car>
@@ -490,6 +518,26 @@
       </images>
     </car>
     <car>
+      <unique_id>EC3TDUMA9TC001191</unique_id>
+      <url>https://jetour-alpha.ru/cars/jetour-t2-20-at-245-hp-4wd-premium-black-2026/</url>
+      <mark_id>Jetour</mark_id>
+      <folder_id>T2</folder_id>
+      <year>2026</year>
+      <vin>EC3TDUMA9TC001191</vin>
+      <price>4649000</price>
+      <sale_price>4109000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>540000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Jetour T2, Премиум, 2.0 AT (245 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/0/full.webp?v=03a0e82f67d0</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/1/full.webp?v=78f4bed1ba9c</image>
+      </images>
+    </car>
+    <car>
       <unique_id>EC3TEUMB2T0003646</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-t2-20-amt-245-hp-4wd-prestige-black-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -505,18 +553,8 @@
       <availability>В наличии</availability>
       <description>Автомобиль Jetour T2, Престиж, 2.0 AMT (245 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/0/full.webp?v=740f912916e1</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/1/full.webp?v=508da27dcb60</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/2/full.webp?v=9827a2231c99</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/3/full.webp?v=b6da49b1fdfc</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/4/full.webp?v=fc25201a6178</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/5/full.webp?v=d2b28e2c5550</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/6/full.webp?v=5908a5ea83a2</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/7/full.webp?v=46b3e55d7a95</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/8/full.webp?v=e4d532215fdc</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/9/full.webp?v=d26fc4152929</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/10/full.webp?v=31b03582f3da</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/11/full.webp?v=b34f56cefd6d</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/0/full.webp?v=44b000cb2bed</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/1/full.webp?v=0fd806644ea5</image>
       </images>
     </car>
     <car>
@@ -535,12 +573,8 @@
       <availability>В наличии</availability>
       <description>Автомобиль Jetour T2, Престиж, 2.0 AMT (245 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/0/full.webp?v=4c8576b43277</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/1/full.webp?v=89eb35c7e7fe</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/2/full.webp?v=62dbe890e642</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/3/full.webp?v=b0cfbd2dab2f</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/4/full.webp?v=b4529e1f972d</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/5/full.webp?v=8ad2dcaaf371</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/0/full.webp?v=f25b9b7cbfa0</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB8T0002744/1/full.webp?v=d378fcf1c69e</image>
       </images>
     </car>
     <car>
@@ -564,6 +598,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/2/full.webp?v=cd4a7a4b150d</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/3/full.webp?v=f5e0dd9938e7</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/4/full.webp?v=b5e4fd409e17</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/5/full.webp?v=cb0a481c7ecc</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/6/full.webp?v=38f03ac24bf5</image>
       </images>
     </car>
     <car>
@@ -587,6 +623,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/2/full.webp?v=9f90f22625c5</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/3/full.webp?v=b402c3b77ff7</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/4/full.webp?v=da9349e3b086</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/5/full.webp?v=cdd846ed1e42</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/6/full.webp?v=a7882845e9d4</image>
       </images>
     </car>
     <car>
@@ -610,6 +648,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/2/full.webp?v=82d178ea8c60</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/3/full.webp?v=98b10e5033be</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/4/full.webp?v=928a6a46f2a1</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/5/full.webp?v=4c20a0d4d667</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/6/full.webp?v=bf4b2f7d2477</image>
       </images>
     </car>
     <car>
@@ -633,6 +673,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/2/full.webp?v=6fed2ea44582</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/3/full.webp?v=9b93cee77e40</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/4/full.webp?v=6a18fde0f740</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/5/full.webp?v=dd0884e5aae8</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/6/full.webp?v=0f5123ba2748</image>
       </images>
     </car>
     <car>
@@ -663,6 +705,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LNNBBDEE2TDC75115/9/full.webp?v=22cb53fda9d1</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LNNBBDEE2TDC75115/10/full.webp?v=3c1e93387fb9</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LNNBBDEE2TDC75115/11/full.webp?v=ef28bfe3199f</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LNNBBDEE2TDC75115/12/full.webp?v=c42fae19c6d6</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LNNBBDEE2TDC75115/13/full.webp?v=9d8f1b35455c</image>
       </images>
     </car>
     <car>
@@ -695,6 +739,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B0TDB86554/11/full.webp?v=a734704eb869</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B0TDB86554/12/full.webp?v=f8cfb489745d</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B0TDB86554/13/full.webp?v=ca02cde226f7</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B0TDB86554/14/full.webp?v=b0f1acad6f6a</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B0TDB86554/15/full.webp?v=f3ce58ce3194</image>
       </images>
     </car>
     <car>
@@ -725,6 +771,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC01281/9/full.webp?v=ca3ded240a3e</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC01281/10/full.webp?v=7cd177f43bfa</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC01281/11/full.webp?v=635d4d188c0e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC01281/12/full.webp?v=2240379354c7</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC01281/13/full.webp?v=82139bf8967f</image>
       </images>
     </car>
     <car>
@@ -754,6 +802,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/9/full.webp?v=932cd2ad8d1f</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/10/full.webp?v=16fc6047cbb7</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/11/full.webp?v=f5461f9f0571</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/12/full.webp?v=0dade92d05be</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/13/full.webp?v=556bf93f120c</image>
       </images>
     </car>
     <car>
@@ -782,6 +832,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/8/full.webp?v=08588c8627aa</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/9/full.webp?v=6f5392bb815a</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/10/full.webp?v=3315c918184d</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/11/full.webp?v=88dcc959aaf2</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC48083/12/full.webp?v=21154f36305c</image>
       </images>
     </car>
     <car>
@@ -809,6 +861,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/7/full.webp?v=68fdb7fe506d</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/8/full.webp?v=3bf46b3dae28</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/9/full.webp?v=e637464abb9b</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/10/full.webp?v=11699d733813</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B7TDC48032/11/full.webp?v=6a4203fce900</image>
       </images>
     </car>
     <car>
@@ -840,6 +894,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDB78864/10/full.webp?v=e219ab795139</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDB78864/11/full.webp?v=756a24cf1390</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDB78864/12/full.webp?v=63c57f8ea744</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDB78864/13/full.webp?v=64b55aa0a143</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDB78864/14/full.webp?v=3e48c6cdf164</image>
       </images>
     </car>
     <car>
@@ -871,6 +927,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/10/full.webp?v=009ade2b1497</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/11/full.webp?v=fab78b67a949</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/12/full.webp?v=5689d0a34970</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/13/full.webp?v=7e71c133e295</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/14/full.webp?v=145214e550ae</image>
       </images>
     </car>
     <car>
@@ -897,6 +955,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/5/full.webp?v=5e9aaaef0048</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/6/full.webp?v=ab31c8d880de</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/7/full.webp?v=c410b6b8a9d2</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/8/full.webp?v=4e6c031771fe</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/9/full.webp?v=356219ef2049</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/13/full.webp?v=f65a5f12dd3e</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/16/full.webp?v=a40672ce6b28</image>
       </images>

@@ -37,42 +37,6 @@
       </images>
     </car>
     <car>
-      <unique_id>EC37LUSM3TC008946</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-gray-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>X70+, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>EC37LUSM3TC008946</vin>
-      <price>3399000</price>
-      <sale_price>2789000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>610000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour X70+, I Рестайлинг, Престиж, 1.6 AMT (190 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/0/full.webp?v=2901d6512b6e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/1/full.webp?v=7066d40d667f</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/2/full.webp?v=fe49d7bc3b5d</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/3/full.webp?v=8c59e4da9e58</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/4/full.webp?v=d64d3a2b05ad</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/5/full.webp?v=d3c801282e67</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/6/full.webp?v=8114a18660c8</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/7/full.webp?v=635191a26645</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/8/full.webp?v=52e52c736087</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/9/full.webp?v=1875d6234354</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/10/full.webp?v=9c3823bc63d8</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/11/full.webp?v=5657af987883</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/12/full.webp?v=0ae723f4f0c9</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/13/full.webp?v=d9b0a7d4ac7b</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/14/full.webp?v=739d3a1946c9</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/15/full.webp?v=92849a9f8e89</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/16/full.webp?v=03509409ec2a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/17/full.webp?v=a3c7ad487243</image>
-      </images>
-    </car>
-    <car>
       <unique_id>EC37LUSM5TC008057</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-white-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -533,28 +497,6 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A7S0000062/6/full.webp?v=d536d2628439</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A7S0000062/7/full.webp?v=77d9a76918d4</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A7S0000062/8/full.webp?v=bba3dbb26a3d</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC3TDUMA9TC001191</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-t2-20-at-245-hp-4wd-premium-black-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>T2</folder_id>
-      <year>2026</year>
-      <vin>EC3TDUMA9TC001191</vin>
-      <price>4649000</price>
-      <sale_price>4109000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>540000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour T2, Премиум, 2.0 AT (245 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/0/full.webp?v=03a0e82f67d0</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/1/full.webp?v=78f4bed1ba9c</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/2/full.webp?v=b0cca1ca755a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/3/full.webp?v=7f8f1119d70c</image>
       </images>
     </car>
     <car>

@@ -25,29 +25,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EC37LUSM3TC008946</id>
-    <link>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-gray-2026/</link>
-    <brand>Jetour</brand>
-    <model>X70+, I Рестайлинг</model>
-    <year>2026</year>
-    <title>Jetour X70+, I Рестайлинг Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/0/full.webp?v=71821e13461e</image_link>
-    <price>3399000 RUB</price>
-    <sale_price>2789000 RUB</sale_price>
-    <min_price>2789000 RUB</min_price>
-    <max_price>3399000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour X70+, I Рестайлинг, Престиж, 1.6 AMT (190 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC37LUSM3TC008946</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EC37LUSM5TC008057</id>
     <link>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-white-2026/</link>
     <brand>Jetour</brand>
@@ -209,29 +186,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EC3DLUFD3TC020267</id>
-    <link>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-gray-2026/</link>
-    <brand>Jetour</brand>
-    <model>Dashing, I</model>
-    <year>2026</year>
-    <title>Jetour Dashing, I Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/0/full.webp?v=a75f0e029410</image_link>
-    <price>2949900 RUB</price>
-    <sale_price>2399900 RUB</sale_price>
-    <min_price>2399900 RUB</min_price>
-    <max_price>2949900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC3DLUFD3TC020267</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EC3DLUFD5TC017127</id>
     <link>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-black-2026/</link>
     <brand>Jetour</brand>
@@ -389,29 +343,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>EC3TDUMA9TC001191</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EC3TEUMB2T0003646</id>
-    <link>https://jetour-alpha.ru/cars/jetour-t2-20-amt-245-hp-4wd-prestige-black-2026/</link>
-    <brand>Jetour</brand>
-    <model>T2</model>
-    <year>2026</year>
-    <title>Jetour T2 Престиж 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/0/full.webp?v=44b000cb2bed</image_link>
-    <price>4449000 RUB</price>
-    <sale_price>3690000 RUB</sale_price>
-    <min_price>3690000 RUB</min_price>
-    <max_price>4449000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour T2, Престиж, 2.0 AMT (245 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC3TEUMB2T0003646</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -600,29 +531,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LVTDD24B2TDC41327</id>
-    <link>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-limited-edition-black-matte-2026/</link>
-    <brand>Jetour</brand>
-    <model>T1</model>
-    <year>2026</year>
-    <title>Jetour T1 Лимитированная версия 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/0/full.webp?v=e6f6385189b4</image_link>
-    <price>4399900 RUB</price>
-    <sale_price>4149900 RUB</sale_price>
-    <min_price>4149900 RUB</min_price>
-    <max_price>4399900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour T1, Лимитированная версия, 2.0 AT (245 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный матовый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>LVTDD24B2TDC41327</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LVTDD24B2TDC48083</id>
     <link>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-premium-gray-matte-2026/</link>
     <brand>Jetour</brand>
@@ -711,29 +619,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>LVTDD24B8TDC38559</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LVTDD24BXTDB79904</id>
-    <link>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-premium-green-2026/</link>
-    <brand>Jetour</brand>
-    <model>T1</model>
-    <year>2026</year>
-    <title>Jetour T1 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/0/full.webp?v=1b5dfd0c6d3e</image_link>
-    <price>4249900 RUB</price>
-    <sale_price>3699900 RUB</sale_price>
-    <min_price>3699900 RUB</min_price>
-    <max_price>4249900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Jetour T1, Премиум, 2.0 AT (245 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>ЗЕЛЕНЫЙ</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>LVTDD24BXTDB79904</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>

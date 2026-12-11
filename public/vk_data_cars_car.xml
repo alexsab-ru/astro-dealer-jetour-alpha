@@ -39,26 +39,6 @@
       </images>
     </car>
     <car>
-      <unique_id>EC37LUSM3TC008946</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-gray-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>X70+, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>EC37LUSM3TC008946</vin>
-      <price>3399000</price>
-      <sale_price>2789000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>610000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour X70+, I Рестайлинг, Престиж, 1.6 AMT (190 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/0/full.webp?v=71821e13461e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC37LUSM3TC008946/1/full.webp?v=287a730aeafb</image>
-      </images>
-    </car>
-    <car>
       <unique_id>EC37LUSM5TC008057</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-x70-plus-i-facelift-16-amt-190-hp-prestige-white-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -300,43 +280,6 @@
       </images>
     </car>
     <car>
-      <unique_id>EC3DLUFD3TC020267</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-gray-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>Dashing, I</folder_id>
-      <year>2026</year>
-      <vin>EC3DLUFD3TC020267</vin>
-      <price>2949900</price>
-      <sale_price>2399900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/0/full.webp?v=a75f0e029410</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/1/full.webp?v=33fb626df9c6</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/2/full.webp?v=6b2851f7e9a8</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/3/full.webp?v=5f6940acc7be</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/4/full.webp?v=248f3398ed3a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/5/full.webp?v=0b1b593a9f2f</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/6/full.webp?v=9499925bfab9</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/7/full.webp?v=46944a3b943b</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/8/full.webp?v=b2f48a4e14d6</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/9/full.webp?v=99940578b11e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/10/full.webp?v=77ecd6079ba6</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/11/full.webp?v=a7b0c8882bad</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/12/full.webp?v=7f240087884e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/13/full.webp?v=9748bf9b3de0</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/14/full.webp?v=887b9db0090e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/15/full.webp?v=6754d0e6081e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/16/full.webp?v=e964a5ba2936</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/17/full.webp?v=d8dae2779e9a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC020267/18/full.webp?v=a136cfbe26e7</image>
-      </images>
-    </car>
-    <car>
       <unique_id>EC3DLUFD5TC017127</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-black-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -549,30 +492,6 @@
       <images>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/0/full.webp?v=74607a065897</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/1/full.webp?v=2a0517ac42a9</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC3TEUMB2T0003646</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-t2-20-amt-245-hp-4wd-prestige-black-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>T2</folder_id>
-      <year>2026</year>
-      <vin>EC3TEUMB2T0003646</vin>
-      <price>4449000</price>
-      <sale_price>3690000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>759000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour T2, Престиж, 2.0 AMT (245 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/0/full.webp?v=44b000cb2bed</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/1/full.webp?v=0fd806644ea5</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/2/full.webp?v=b6f5ab961033</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/3/full.webp?v=14180bd93743</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/4/full.webp?v=98855568e470</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TEUMB2T0003646/5/full.webp?v=dddc336bcb6c</image>
       </images>
     </car>
     <car>
@@ -825,38 +744,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LVTDD24B2TDC41327</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-limited-edition-black-matte-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>T1</folder_id>
-      <year>2026</year>
-      <vin>LVTDD24B2TDC41327</vin>
-      <price>4399900</price>
-      <sale_price>4149900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>250000</max_benefit>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour T1, Лимитированная версия, 2.0 AT (245 л.с.) 4WD, 2026 г.</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/0/full.webp?v=e6f6385189b4</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/1/full.webp?v=1542b4226b21</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/2/full.webp?v=908f68371cef</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/3/full.webp?v=e450a183bb8c</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/4/full.webp?v=2d9d1f77f9ee</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/5/full.webp?v=1616e1f58d08</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/6/full.webp?v=3b9df1a8b52b</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/7/full.webp?v=3ab8ca88e1f4</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/8/full.webp?v=e87f29d4987d</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/9/full.webp?v=932cd2ad8d1f</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/10/full.webp?v=16fc6047cbb7</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/11/full.webp?v=f5461f9f0571</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/12/full.webp?v=0dade92d05be</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/13/full.webp?v=556bf93f120c</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/14/full.webp?v=afd6f6d3da0c</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LVTDD24B2TDC48083</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-premium-gray-matte-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -991,40 +878,6 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/14/full.webp?v=145214e550ae</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/15/full.webp?v=8db358eb658f</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B8TDC38559/16/full.webp?v=761bda7f0542</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>LVTDD24BXTDB79904</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-t1-20-at-245-hp-4wd-premium-green-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>T1</folder_id>
-      <year>2026</year>
-      <vin>LVTDD24BXTDB79904</vin>
-      <price>4249900</price>
-      <sale_price>3699900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
-      <color>зеленый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour T1, Премиум, 2.0 AT (245 л.с.) 4WD, 2026 г., зеленый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/0/full.webp?v=1b5dfd0c6d3e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/1/full.webp?v=d25bb1ddfdb0</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/2/full.webp?v=feabd6174856</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/3/full.webp?v=46e46056b123</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/4/full.webp?v=1a1761b30c5c</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/5/full.webp?v=5e9aaaef0048</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/6/full.webp?v=ab31c8d880de</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/7/full.webp?v=c410b6b8a9d2</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/8/full.webp?v=4e6c031771fe</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/9/full.webp?v=356219ef2049</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/10/full.webp?v=5ecb82a0a318</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/11/full.webp?v=5d185cf44013</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/12/full.webp?v=2e2797a51dcf</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/13/full.webp?v=f65a5f12dd3e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/14/full.webp?v=0ffd158978a5</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24BXTDB79904/16/full.webp?v=a40672ce6b28</image>
       </images>
     </car>
   </cars>

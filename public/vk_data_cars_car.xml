@@ -244,74 +244,6 @@
       </images>
     </car>
     <car>
-      <unique_id>EC3DLUFD3TC016803</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-white-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>Dashing, I</folder_id>
-      <year>2026</year>
-      <vin>EC3DLUFD3TC016803</vin>
-      <price>2949900</price>
-      <sale_price>2399900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/0/full.webp?v=3ecfe3ea3a3d</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/1/full.webp?v=bf4c200e620a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/2/full.webp?v=6a5b7023142a</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/3/full.webp?v=78222c656e82</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/4/full.webp?v=580838b8be74</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/5/full.webp?v=a8885200db89</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/6/full.webp?v=46f8437a884e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/7/full.webp?v=e56d18615133</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/8/full.webp?v=0d25bc19bba7</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/9/full.webp?v=5f58e371c565</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/10/full.webp?v=8db0f15f2618</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/11/full.webp?v=67f921c8b001</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/12/full.webp?v=930b99f393c1</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/13/full.webp?v=d1c9096d5f24</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/14/full.webp?v=dcd6936c3861</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/15/full.webp?v=4181429a1910</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/16/full.webp?v=6b3784940db1</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD3TC016803/17/full.webp?v=6a17450c595d</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC3DLUFD5TC017127</unique_id>
-      <url>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-black-2026/</url>
-      <mark_id>Jetour</mark_id>
-      <folder_id>Dashing, I</folder_id>
-      <year>2026</year>
-      <vin>EC3DLUFD5TC017127</vin>
-      <price>2949900</price>
-      <sale_price>2399900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>550000</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/0/full.webp?v=b34974193407</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/1/full.webp?v=ef250c5b4c39</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/2/full.webp?v=88f22a86beeb</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/3/full.webp?v=bd82ff802b98</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/4/full.webp?v=a2ff72502f9b</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/5/full.webp?v=94c84cbafcb2</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/6/full.webp?v=fd8315fd01d9</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/7/full.webp?v=a41f02a9d599</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/8/full.webp?v=f2aa19ed1090</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/9/full.webp?v=66140a5074d0</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/10/full.webp?v=b149964b166f</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/11/full.webp?v=6b73e47fb8e0</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/12/full.webp?v=34119942d4b4</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/13/full.webp?v=75996662e100</image>
-      </images>
-    </car>
-    <car>
       <unique_id>EC3DLUFD6TC016861</unique_id>
       <url>https://jetour-alpha.ru/cars/jetour-dashing-i-15-amt-147-hp-prestige-white-2026/</url>
       <mark_id>Jetour</mark_id>
@@ -519,64 +451,6 @@
       </images>
     </car>
     <car>
-      <unique_id>EFEDB21B1T4000896</unique_id>
-      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</url>
-      <mark_id>Votour</mark_id>
-      <folder_id>V5</folder_id>
-      <year>2026</year>
-      <vin>EFEDB21B1T4000896</vin>
-      <price>2649900</price>
-      <sale_price>2209900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>440000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/0/full.webp?v=2bcd431dfbcf</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/1/full.webp?v=20f9351848f4</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/2/full.webp?v=cd4a7a4b150d</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/3/full.webp?v=f5e0dd9938e7</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/4/full.webp?v=b5e4fd409e17</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/5/full.webp?v=cb0a481c7ecc</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/6/full.webp?v=38f03ac24bf5</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/7/full.webp?v=57a639b0069e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/8/full.webp?v=1fd7a0899407</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/9/full.webp?v=67752ea0ac9e</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4000896/10/full.webp?v=0fbd033c03ba</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EFEDB21B3T4000902</unique_id>
-      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</url>
-      <mark_id>Votour</mark_id>
-      <folder_id>V5</folder_id>
-      <year>2026</year>
-      <vin>EFEDB21B3T4000902</vin>
-      <price>2649900</price>
-      <sale_price>2209900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>440000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/0/full.webp?v=34226e684890</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/1/full.webp?v=7402f037d967</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/2/full.webp?v=9f90f22625c5</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/3/full.webp?v=b402c3b77ff7</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/4/full.webp?v=da9349e3b086</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/5/full.webp?v=cdd846ed1e42</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/6/full.webp?v=a7882845e9d4</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/7/full.webp?v=a3182e095908</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/8/full.webp?v=7f9a806b7563</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/9/full.webp?v=f1f7904f59fa</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B3T4000902/10/full.webp?v=d12753749775</image>
-      </images>
-    </car>
-    <car>
       <unique_id>EFEDB21B6T4000893</unique_id>
       <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-white-2026/</url>
       <mark_id>Votour</mark_id>
@@ -603,35 +477,6 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/8/full.webp?v=5aac88f7e3a9</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/9/full.webp?v=636be39aecc2</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4000893/10/full.webp?v=cbaab43e10c9</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EFEDB21B8T4101594</unique_id>
-      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-grey-2026/</url>
-      <mark_id>Votour</mark_id>
-      <folder_id>V5</folder_id>
-      <year>2026</year>
-      <vin>EFEDB21B8T4101594</vin>
-      <price>2649900</price>
-      <sale_price>2209900</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>440000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/0/full.webp?v=acf10e7db2a3</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/1/full.webp?v=64bba2c5d926</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/2/full.webp?v=6fed2ea44582</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/3/full.webp?v=9b93cee77e40</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/4/full.webp?v=6a18fde0f740</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/5/full.webp?v=dd0884e5aae8</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/6/full.webp?v=0f5123ba2748</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/7/full.webp?v=2ee3f0aae539</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/8/full.webp?v=55900e7faa1b</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/9/full.webp?v=01732f22f57c</image>
-        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4101594/10/full.webp?v=dc22e0dba5af</image>
       </images>
     </car>
     <car>

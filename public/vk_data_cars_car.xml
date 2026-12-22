@@ -355,6 +355,8 @@
       <images>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA7TC001688/0/full.webp?v=ec47363858a6</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA7TC001688/1/full.webp?v=e97a828c1129</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA7TC001688/2/full.webp?v=b406fe054131</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA7TC001688/3/full.webp?v=a864601dc527</image>
       </images>
     </car>
     <car>
@@ -391,6 +393,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA8TC001666/15/full.webp?v=2468cb24c1a4</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA8TC001666/16/full.webp?v=019d4037ea4c</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA8TC001666/17/full.webp?v=10b38e66da76</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA8TC001666/18/full.webp?v=9afca7640e4e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA8TC001666/19/full.webp?v=430a2b1b58dd</image>
       </images>
     </car>
     <car>
@@ -429,6 +433,28 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/17/full.webp?v=462b1edb4482</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/18/full.webp?v=b3b42641a427</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/19/full.webp?v=91f4ece120ae</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/20/full.webp?v=8b06592d7235</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3TDUMA9TC001191/21/full.webp?v=367d6a7c9510</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B0T4101086</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-grey-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B0T4101086</vin>
+      <price>2649900</price>
+      <sale_price>2109900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>540000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4101086/0/full.webp?v=4fff8c99f2d3</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4101086/1/full.webp?v=722337ce9f53</image>
       </images>
     </car>
     <car>
@@ -465,6 +491,28 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/15/full.webp?v=040a75cd878a</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/16/full.webp?v=f9fd4bedccce</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/17/full.webp?v=fb6613319006</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/18/full.webp?v=dac001df04a1</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/19/full.webp?v=cf7fd2905199</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B0T4105025</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-classic-grey-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B0T4105025</vin>
+      <price>2209900</price>
+      <sale_price>1899900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>310000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Классик, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4105025/0/full.webp?v=5f646ae3302a</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4105025/1/full.webp?v=ad56eed3c90c</image>
       </images>
     </car>
     <car>
@@ -485,6 +533,28 @@
       <images>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4100819/0/full.webp?v=0db092a6aed3</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4100819/1/full.webp?v=4569ec1408cd</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4100819/2/full.webp?v=bc32939f2040</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4100819/3/full.webp?v=d80c9f1d7b15</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B1T4105244</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-classic-white-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B1T4105244</vin>
+      <price>2209900</price>
+      <sale_price>1849900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>360000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Классик, 1.5 AMT (147 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4105244/0/full.webp?v=deae4e5d6b4e</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4105244/1/full.webp?v=d67a5b384ae0</image>
       </images>
     </car>
     <car>
@@ -521,6 +591,28 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B2T4101395/15/full.webp?v=5e5e33d27026</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B2T4101395/16/full.webp?v=2b8f95290d04</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B2T4101395/17/full.webp?v=3f346e3829ec</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B2T4101395/18/full.webp?v=c489df4fbdfc</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B2T4101395/19/full.webp?v=b12cdc1da807</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B5T4101018</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-grey-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B5T4101018</vin>
+      <price>2649900</price>
+      <sale_price>2109900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>540000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4101018/0/full.webp?v=5f5ef5ce8368</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4101018/1/full.webp?v=0a324ad945ba</image>
       </images>
     </car>
     <car>
@@ -557,6 +649,48 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/15/full.webp?v=f5b3a3b10d39</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/16/full.webp?v=212feef3a9dc</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/17/full.webp?v=6db8f6dd90a9</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/18/full.webp?v=745a9ee090ff</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/19/full.webp?v=19f320d597d3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B6T4105031</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-classic-grey-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B6T4105031</vin>
+      <price>2209900</price>
+      <sale_price>1899900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>310000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Классик, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4105031/0/full.webp?v=f1bdea123068</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4105031/1/full.webp?v=3ee844aff56d</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EFEDB21B8T4103961</unique_id>
+      <url>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-black-2026/</url>
+      <mark_id>Votour</mark_id>
+      <folder_id>V5</folder_id>
+      <year>2026</year>
+      <vin>EFEDB21B8T4103961</vin>
+      <price>2649900</price>
+      <sale_price>2109900</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>540000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4103961/0/full.webp?v=db7a8317f9b0</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B8T4103961/1/full.webp?v=25b4119d9992</image>
       </images>
     </car>
     <car>
@@ -698,6 +832,8 @@
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/15/full.webp?v=2161b4aa0c81</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/16/full.webp?v=3c99a4547d43</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/17/full.webp?v=be6ed7ed369a</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/18/full.webp?v=6b881a0b8b79</image>
+        <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/LVTDD24B2TDC41327/19/full.webp?v=961a9db7ad73</image>
       </images>
     </car>
     <car>

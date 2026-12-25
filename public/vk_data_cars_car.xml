@@ -181,8 +181,8 @@
       <folder_id>Dashing, I</folder_id>
       <year>2026</year>
       <vin>EC3DLUFD5TC017127</vin>
-      <price>2949900</price>
-      <sale_price>2379900</sale_price>
+      <price>3049900</price>
+      <sale_price>2479900</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>570000</max_benefit>
@@ -313,7 +313,7 @@
     </car>
     <car>
       <unique_id>EC3SPU2A7S0000062</unique_id>
-      <url>https://jetour-alpha.ru/cars/soueast-s09-20-at-197-hp-4wd-premium-black-matte-2025/</url>
+      <url>https://jetour-alpha.ru/cars/soueast-s09-20-at-197-hp-4wd-premium-black-2025/</url>
       <mark_id>Soueast</mark_id>
       <folder_id>S09</folder_id>
       <year>2025</year>
@@ -323,8 +323,9 @@
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>1000000</max_benefit>
+      <color>черный</color>
       <availability>В наличии</availability>
-      <description>Автомобиль Soueast S09, Премиум, 2.0 AT (197 л.с.) 4WD, 2025 г.</description>
+      <description>Автомобиль Soueast S09, Премиум, 2.0 AT (197 л.с.) 4WD, 2025 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A7S0000062/0/full.webp?v=3c9ef8c262ef</image>
         <image>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3SPU2A7S0000062/1/full.webp?v=5765c68e5160</image>

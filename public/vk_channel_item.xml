@@ -124,10 +124,10 @@
     <year>2026</year>
     <title>Jetour Dashing, I Престиж 2026</title>
     <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EC3DLUFD5TC017127/0/full.webp?v=b34974193407</image_link>
-    <price>2949900 RUB</price>
-    <sale_price>2379900 RUB</sale_price>
-    <min_price>2379900 RUB</min_price>
-    <max_price>2949900 RUB</max_price>
+    <price>3049900 RUB</price>
+    <sale_price>2479900 RUB</sale_price>
+    <min_price>2479900 RUB</min_price>
+    <max_price>3049900 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Jetour Dashing, I, Престиж, 1.5 AMT (147 л.с.), 2026 г.</description>
     <exterior_color>Черный</exterior_color>
@@ -210,7 +210,7 @@
   </item>
   <item>
     <id>EC3SPU2A7S0000062</id>
-    <link>https://jetour-alpha.ru/cars/soueast-s09-20-at-197-hp-4wd-premium-black-matte-2025/</link>
+    <link>https://jetour-alpha.ru/cars/soueast-s09-20-at-197-hp-4wd-premium-black-2025/</link>
     <brand>Soueast</brand>
     <model>S09</model>
     <year>2025</year>
@@ -222,7 +222,7 @@
     <max_price>4099000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Soueast S09, Премиум, 2.0 AT (197 л.с.) 4WD, 2025 г.</description>
-    <exterior_color>Черный матовый</exterior_color>
+    <exterior_color>Черный</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>

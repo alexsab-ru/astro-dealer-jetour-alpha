@@ -301,52 +301,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EFEDB21B0T4102965</id>
-    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-black-2026/</link>
-    <brand>Votour</brand>
-    <model>V5</model>
-    <year>2026</year>
-    <title>Votour V5 Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4102965/0/full.webp?v=d35470e75379</image_link>
-    <price>2649900 RUB</price>
-    <sale_price>2109900 RUB</sale_price>
-    <min_price>2109900 RUB</min_price>
-    <max_price>2649900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EFEDB21B0T4102965</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EFEDB21B0T4105025</id>
-    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-classic-grey-2026/</link>
-    <brand>Votour</brand>
-    <model>V5</model>
-    <year>2026</year>
-    <title>Votour V5 Классик 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B0T4105025/0/full.webp?v=5f646ae3302a</image_link>
-    <price>2209900 RUB</price>
-    <sale_price>1899900 RUB</sale_price>
-    <min_price>1899900 RUB</min_price>
-    <max_price>2209900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Votour V5, Классик, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EFEDB21B0T4105025</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EFEDB21B1T4100819</id>
     <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-grey-2026/</link>
     <brand>Votour</brand>
@@ -376,7 +330,7 @@
     <model>V5</model>
     <year>2026</year>
     <title>Votour V5 Классик 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4105244/0/full.webp?v=deae4e5d6b4e</image_link>
+    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B1T4105244/0/full.webp?v=eb2db10c150c</image_link>
     <price>2209900 RUB</price>
     <sale_price>1849900 RUB</sale_price>
     <min_price>1849900 RUB</min_price>
@@ -435,52 +389,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>EFEDB21B5T4101018</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EFEDB21B5T4102962</id>
-    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-comfort-black-2026/</link>
-    <brand>Votour</brand>
-    <model>V5</model>
-    <year>2026</year>
-    <title>Votour V5 Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B5T4102962/0/full.webp?v=6b727a45d645</image_link>
-    <price>2649900 RUB</price>
-    <sale_price>2109900 RUB</sale_price>
-    <min_price>2109900 RUB</min_price>
-    <max_price>2649900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Votour V5, Комфорт, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EFEDB21B5T4102962</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EFEDB21B6T4105031</id>
-    <link>https://jetour-alpha.ru/cars/votour-v5-15-amt-147-hp-classic-grey-2026/</link>
-    <brand>Votour</brand>
-    <model>V5</model>
-    <year>2026</year>
-    <title>Votour V5 Классик 2026</title>
-    <image_link>https://img.upspace.ru/cars/jetour-alpha.ru/new/EFEDB21B6T4105031/0/full.webp?v=f1bdea123068</image_link>
-    <price>2209900 RUB</price>
-    <sale_price>1899900 RUB</sale_price>
-    <min_price>1899900 RUB</min_price>
-    <max_price>2209900 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Votour V5, Классик, 1.5 AMT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EFEDB21B6T4105031</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
